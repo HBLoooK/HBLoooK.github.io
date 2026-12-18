@@ -1,0 +1,2 @@
+# app-ads.txt for JeConjugue (ma.hamza.jeconjugue) - developer AlphaLoopAi
+google.com, pub-3493593869359820, DIRECT, f08c47fec0942fa0
